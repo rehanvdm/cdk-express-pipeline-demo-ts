@@ -32,7 +32,7 @@
   },
   "dependencies": {
     "aws-cdk-lib": "2.136.0",
-    "cdk-express-pipeline": "^2.3.2",
+    "cdk-express-pipeline": "^2.3.3",
     "constructs": "^10.8.1",
     "source-map-support": "^0.5.21"
   }
